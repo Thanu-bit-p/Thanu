@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS</title>
+   <link rel="stylesheet" href="style.css">
+    <style>
+        .intstyle{
+            background-color: rgb(241, 241, 179);
+        }
+       
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1><b>CSS: External vs Internal vs Inline</b></h1>
+
+    <p>Open DevTools and inspect each box to see where the styles come from.</p>
+
+    <h2><b>External CSS</b></h2>
+
+    <div class="exterstyle">
+    Styled by <b>external</b> CSS from styles.css.
+    </div>
+    <hr>
+    <h2><b>Internal CSS</b></h2>
+    <div class="intstyle">
+    <p>Styled by <b>internal</b> CSS in the style tag of this page.</p>
+    </div>
+    <hr>
+    <h2><b>Inline CSS</b></h2>
+    <p style="background-color: rgb(170, 231, 170);">Styled by <b>inline</b> CSS via the style = "" attribute on this element.</p>
+    <hr>
+    <h2><b>Specificity Showdown (Who wins?) </b></h2>
+    <p>The same element is targeted  by external, internal, and inline rules:
+        <ul>
+            <li>External sets it to <b>blue</b></li>
+            <li>Internal tries to make it <b>green</b></li>
+            <li>Inline forces it to <b>red</b></li>
+        </ul>
+    </p>
+</body>
+</html>
