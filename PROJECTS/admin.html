@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="admin-body">
+
+<header class="sub-header admin-header">
+  <h1>Admin Dashboard</h1>
+  <p>Manage platform users, resources, and support structure.</p>
+
+  <div class="header-buttons">
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </div>
+</header>
+
+<section class="content-card admin-section">
+  <h2>Platform Resources</h2>
+  <table class="admin-table">
+    <tr>
+      <th>Resource Name</th>
+      <th>Category</th>
+      <th>Last Updated</th>
+      <th>Action</th>
+    </tr>
+    <tr>
+      <td>Legal Rights Guide</td>
+      <td>Documents</td>
+      <td>02 Feb 2025</td>
+      <td><button class="edit-btn">Edit</button></td>
+    </tr>
+    <tr>
+      <td>Safe Shelters List</td>
+      <td>Support Services</td>
+      <td>28 Jan 2025</td>
+      <td><button class="edit-btn">Edit</button></td>
+    </tr>
+    <tr>
+      <td>Counselling Training PDF</td>
+      <td>Staff Tools</td>
+      <td>15 Jan 2025</td>
+      <td><button class="edit-btn">Edit</button></td>
+    </tr>
+  </table>
+</section>
+
+<section class="content-card admin-section">
+  <h2>User Accounts</h2>
+  <table class="admin-table">
+    <tr>
+      <th>Role</th>
+      <th>Name / ID</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+    <tr>
+      <td>Counsellor</td>
+      <td>CNS-0031</td>
+      <td>Active</td>
+      <td><button class="disable-btn">Disable</button></td>
+    </tr>
+    <tr>
+      <td>Legal Advisor</td>
+      <td>LEG-0089</td>
+      <td>Active</td>
+      <td><button class="disable-btn">Disable</button></td>
+    </tr>
+    <tr>
+      <td>Counsellor</td>
+      <td>CNS-0177</td>
+      <td>Pending Review</td>
+      <td><button class="disable-btn">Disable</button></td>
+    </tr>
+  </table>
+</section>
+
+<section class="content-card admin-notes">
+  <h2>System Notes</h2>
+  <textarea placeholder="Record admin notes here..."></textarea>
+  <button class="save-btn">Save Notes</button>
+</section>
+
+</body>
+</html>

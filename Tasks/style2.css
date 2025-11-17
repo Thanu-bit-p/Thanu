@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #fafafa;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: rgb(83, 23, 95);
+  font-size: xx-large;
+  font-family:fantasy  ;
+}
+
+center{
+  font-family:cursive ;
+  color: rgb(14, 14, 136);
+}
+
+h2{
+  font-family:Verdana, Geneva, Tahoma, sans-serif ;
+  color: rgb(161, 17, 92);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product {
+  background: #a7f0ac;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.price {
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+/* Tablet View */
+@media (max-width: 900px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .product img {
+    width: 80%;
+  }
+
+}
+
+a{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: small;
+}
