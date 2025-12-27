@@ -470,3 +470,46 @@ footer {
 .legal-contacts a:hover {
   text-decoration: underline;
 }
+
+
+/* =========================
+   DARK THEME OVERRIDES
+========================= */
+
+.dark-theme {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.dark-theme .content-card,
+.dark-theme .legal-section,
+.dark-theme .legal-contacts {
+  background: #111827;
+  color: #e5e7eb;
+}
+
+.dark-theme .legal-resource {
+  background: #1f2933;
+}
+
+.dark-theme .open-btn {
+  background: #60a5fa;
+}
+
+.dark-theme a {
+  color: #93c5fd;
+}
+
+/* =========================
+   THEME TOGGLE BUTTON
+========================= */
+
+.theme-toggle {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: #ffffff;
+  color: #1e293b;
+}
